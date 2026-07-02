@@ -77,3 +77,34 @@ font-size:14px;
 color:#666;
 
 }
+/* ================= Mobile ================= */
+
+@media(max-width:768px){
+
+footer{
+
+padding:40px 20px;
+
+}
+
+footer h2{
+
+font-size:30px;
+
+}
+
+.social{
+
+flex-wrap:wrap;
+
+gap:15px;
+
+}
+
+.social a{
+
+padding:10px 16px;
+
+}
+
+}

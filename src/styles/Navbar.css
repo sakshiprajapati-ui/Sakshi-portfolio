@@ -61,3 +61,40 @@ nav a:hover{
 color:red;
 
 }
+/* ================= Mobile ================= */
+
+@media(max-width:768px){
+
+nav{
+
+padding:15px 20px;
+
+flex-direction:column;
+
+}
+
+nav h1{
+
+font-size:32px;
+
+}
+
+nav ul{
+
+margin-top:20px;
+
+gap:18px;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+nav a{
+
+font-size:16px;
+
+}
+
+}
