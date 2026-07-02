@@ -1,44 +1,34 @@
 import "../styles/Hero.css";
 import profile from "../assets/sakshi3.png";
 
-function Hero(){
+function Hero() {
+  return (
+    <section className="hero">
+      <div className="left">
+        <h3>Hello, I'm</h3>
 
-return(
+        <h1 className="first-name">Sakshi</h1>
 
-<section className="hero">
+         <h1 className="last-name">Prajapati</h1>
 
-<div className="left">
+        <h2>Frontend Developer</h2>
 
-<h3>Hello, I'm</h3>
+        <p>I create responsive modern websites using React.js.</p>
 
-<h1>Sakshi <span>Prajapati</span></h1>
+        <div className="buttons">
+          <button className="btn1">View Projects</button>
 
-<h2>Frontend Developer</h2>
+          <a href=".public/Sakshi Resume1 (3).pdf" download className="btn2">
+            Download CV
+          </a>
+        </div>
+      </div>
 
-<p>
-
-I create responsive modern websites using React.js and Next.js.
-
-</p>
-
-<button>
-
-View Projects
-
-</button>
-
-</div>
-
-<div className="right">
-
-<img src={profile} alt="" />
-
-</div>
-
-</section>
-
-)
-
+      <div className="right">
+        <img src={profile} alt="Sakshi Prajapati" />
+      </div>
+    </section>
+  );
 }
 
 export default Hero;
