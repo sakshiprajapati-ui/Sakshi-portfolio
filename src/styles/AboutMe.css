@@ -1,0 +1,191 @@
+.about{
+
+padding:120px 10%;
+
+background:#050505;
+
+}
+
+.about-title{
+
+text-align:center;
+
+margin-bottom:70px;
+
+}
+
+.about-title p{
+
+color:red;
+
+letter-spacing:6px;
+
+font-size:18px;
+
+}
+
+.about-title h2{
+
+font-size:55px;
+
+color:white;
+
+margin-top:15px;
+
+}
+
+.about-container{
+
+display:flex;
+
+justify-content:space-between;
+
+gap:60px;
+
+align-items:center;
+
+}
+
+.about-left{
+
+width:40%;
+
+display:flex;
+
+flex-direction:column;
+
+gap:25px;
+
+}
+
+.about-card{
+
+background:#111;
+
+padding:30px;
+
+border:1px solid #ff2020;
+
+border-radius:15px;
+
+transition:.4s;
+
+}
+
+.about-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 25px red;
+
+}
+
+.about-card h3{
+
+color:red;
+
+margin-bottom:15px;
+
+font-size:24px;
+
+}
+
+.about-card p{
+
+color:#ddd;
+
+line-height:1.8;
+
+}
+
+.about-right{
+
+width:55%;
+
+}
+
+.about-right h3{
+
+color:red;
+
+font-size:24px;
+
+}
+
+.about-right h1{
+
+font-size:60px;
+
+color:white;
+
+margin:20px 0;
+
+}
+
+.about-right span{
+
+color:red;
+
+}
+
+.about-right p{
+
+color:#cfcfcf;
+
+font-size:18px;
+
+line-height:2;
+
+margin-bottom:25px;
+
+}
+
+.stats{
+
+display:flex;
+
+gap:40px;
+
+margin-top:40px;
+
+}
+
+.stats div{
+
+background:#111;
+
+padding:20px 35px;
+
+border:1px solid red;
+
+border-radius:12px;
+
+text-align:center;
+
+transition:.4s;
+
+}
+
+.stats div:hover{
+
+box-shadow:0 0 20px red;
+
+transform:scale(1.05);
+
+}
+
+.stats h2{
+
+color:red;
+
+font-size:40px;
+
+}
+
+.stats span{
+
+color:white;
+
+font-size:17px;
+
+}

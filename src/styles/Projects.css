@@ -1,0 +1,129 @@
+.projects{
+    padding:100px 10%;
+    background:#050505;
+}
+
+.projects h2{
+    text-align:center;
+    color:#ff2020;
+    font-size:50px;
+    margin-bottom:60px;
+}
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.project-card{
+
+    background:#111;
+
+    border:1px solid #ff2020;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    transition:.4s;
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 25px rgba(255,0,0,.7);
+
+}
+
+.project-card h3{
+
+    color:white;
+
+    margin-bottom:15px;
+
+    font-size:28px;
+
+}
+
+.project-card p{
+
+    color:#ccc;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+.tech-stack{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-bottom:25px;
+
+}
+
+.tech-stack span{
+
+    border:1px solid red;
+
+    color:red;
+
+    padding:8px 14px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+}
+
+.buttons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.buttons a{
+
+    text-decoration:none;
+
+    padding:12px 20px;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+.buttons a:first-child{
+
+    background:#111;
+
+    border:1px solid red;
+
+    color:red;
+
+}
+
+.buttons a:last-child{
+
+    background:red;
+
+    color:white;
+
+}
+
+.buttons a:hover{
+
+    box-shadow:0 0 20px red;
+
+}

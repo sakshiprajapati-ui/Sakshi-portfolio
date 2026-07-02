@@ -1,0 +1,79 @@
+footer{
+
+padding:50px;
+
+background:#090909;
+
+text-align:center;
+
+border-top:1px solid red;
+
+}
+
+footer h2{
+
+font-size:40px;
+
+color:white;
+
+}
+
+footer span{
+
+color:red;
+
+}
+
+footer p{
+
+color:#aaa;
+
+margin-top:15px;
+
+}
+
+.social{
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+margin:30px 0;
+
+}
+
+.social a{
+
+color:white;
+
+text-decoration:none;
+
+border:1px solid red;
+
+padding:12px 20px;
+
+border-radius:8px;
+
+transition:.4s;
+
+}
+
+.social a:hover{
+
+background:red;
+
+box-shadow:0 0 15px red;
+
+}
+
+.copy{
+
+margin-top:25px;
+
+font-size:14px;
+
+color:#666;
+
+}
